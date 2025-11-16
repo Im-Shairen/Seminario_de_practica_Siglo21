@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.control.Label?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17.0.6"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.seminario_de_practica.controllers.MenuController">
+
+    <children>
+
+        <VBox spacing="20" alignment="TOP_CENTER" prefWidth="1087" prefHeight="733">
+
+            <children>
+
+                <Label text="Sistema Contable" style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+
+                <HBox spacing="40" alignment="CENTER">
+
+                    <!-- Pie Chart -->
+                    <PieChart fx:id="pieBalance" prefWidth="450" prefHeight="350" />
+
+                    <!-- Bar Chart -->
+                    <BarChart fx:id="barMovimientos" prefWidth="450" prefHeight="350">
+                        <xAxis>
+                            <CategoryAxis label="Cuenta" />
+                        </xAxis>
+                        <yAxis>
+                            <NumberAxis label="Monto" />
+                        </yAxis>
+                    </BarChart>
+
+                </HBox>
+
+            </children>
+        </VBox>
+
+    </children>
+</AnchorPane>

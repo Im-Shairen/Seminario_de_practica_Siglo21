@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<TabPane xmlns="http://javafx.com/javafx/17.0.6"
+         xmlns:fx="http://javafx.com/fxml/1"
+         fx:controller="com.example.seminario_de_practica.controllers.RegisterController"
+         tabClosingPolicy="UNAVAILABLE">
+
+    <tabs>
+
+        <Tab text="Usuarios">
+            <content>
+                <VBox spacing="10">
+                    <padding>
+                        <Insets top="20" right="20" bottom="20" left="20"/>
+                    </padding>
+                    <TextField fx:id="txtNombre" promptText="Nombres"/>
+                    <TextField fx:id="txtApellido" promptText="Apellido"/>
+                    <TextField fx:id="txtEmail" promptText="Email"/>
+                    <PasswordField fx:id="txtContrasena" promptText="Contraseña"/>
+                    <ComboBox fx:id="comboRol" promptText="Rol"/>
+                    <Button text="Registrar Usuario" fx:id="btnRegistrarUsuario"/>
+                </VBox>
+            </content>
+        </Tab>
+
+        <Tab text="Cuentas">
+            <content>
+                <VBox spacing="10">
+                    <padding>
+                        <Insets top="20" right="20" bottom="20" left="20"/>
+                    </padding>
+                    <TextField fx:id="txtCuenta" promptText="Nombre de la Cuenta"/>
+                    <ComboBox fx:id="comboTipoCuenta" promptText="Tipo de Cuenta"/>
+                    <Button text="Registrar Cuenta" fx:id="btnRegistrarCuenta"/>
+                </VBox>
+            </content>
+        </Tab>
+
+        <Tab text="Asientos">
+            <content>
+                <VBox spacing="10">
+                    <padding>
+                        <Insets top="20" right="20" bottom="20" left="20"/>
+                    </padding>
+                    <Label text="Crear Asiento"/>
+                    <ComboBox fx:id="comboUsuario" promptText="Usuario creador"/>
+                    <DatePicker fx:id="pickerFecha"/>
+                    <TextField fx:id="txtDescripcion" promptText="Descripción"/>
+                    <Button fx:id="btnCrearAsiento" text="Crear Asiento"/>
+                </VBox>
+            </content>
+        </Tab>
+
+        <Tab text="Movimientos">
+            <content>
+                <VBox spacing="10">
+                    <padding>
+                        <Insets top="20" right="20" bottom="20" left="20"/>
+                    </padding>
+
+                    <Label text="Registrar Movimiento"/>
+
+                    <ComboBox fx:id="comboAsiento" promptText="Asiento"/>
+                    <ComboBox fx:id="comboCuenta" promptText="Cuenta"/>
+                    <TextField fx:id="txtDebe" promptText="Debe"/>
+                    <TextField fx:id="txtHaber" promptText="Haber"/>
+
+                    <Button fx:id="btnRegistrarMovimiento" text="Registrar Movimiento"/>
+                </VBox>
+            </content>
+        </Tab>
+
+    </tabs>
+
+</TabPane>

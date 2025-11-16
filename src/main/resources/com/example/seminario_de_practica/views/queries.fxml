@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.geometry.Insets?>
+<VBox xmlns="http://javafx.com/javafx/17.0.6"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.seminario_de_practica.controllers.QueriesController">
+
+    <padding>
+        <Insets top="10.0" right="10.0" bottom="10.0" left="10.0"/>
+    </padding>
+
+    <!-- BOTÓN DE REFRESCO -->
+    <HBox alignment="CENTER_RIGHT">
+        <Button fx:id="btnRefrescar" text="Refrescar tablas"/>
+    </HBox>
+
+    <!-- TABPANE -->
+    <TabPane fx:id="tabPaneConsultas" tabClosingPolicy="UNAVAILABLE">
+        <tabs>
+
+            <Tab text="Usuarios">
+                <content>
+                    <TableView fx:id="tablaUsuarios"/>
+                </content>
+            </Tab>
+
+            <Tab text="Cuentas">
+                <content>
+                    <TableView fx:id="tablaCuentas"/>
+                </content>
+            </Tab>
+
+            <Tab text="Movimientos">
+                <content>
+                    <TableView fx:id="tablaMovimientos"/>
+                </content>
+            </Tab>
+
+            <Tab text="Balance">
+                <content>
+                    <TableView fx:id="tablaBalance"/>
+                </content>
+            </Tab>
+
+        </tabs>
+    </TabPane>
+
+</VBox>
+

@@ -1,0 +1,14 @@
+/*archivo css no implementado*/
+.button {
+    -fx-background-color: linear-gradient(to bottom, #4a90e2, #357ab8);
+
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-padding: 6 16;
+}
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #5aa0f0, #3d8ce0);
+}
+.button:pressed {
+    -fx-background-color: #2e68a5;
+}
